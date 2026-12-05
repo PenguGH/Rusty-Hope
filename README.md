@@ -1,6 +1,8 @@
 # Rusty-Hope
 2d action platformer game
 
+Fall 2024 semester project
+
 ## Unity Version: 2022.3.43f1
 
 Tech lead/Project Manager & Level Designer: Carter P
