@@ -3,9 +3,10 @@
 
 ## Unity Version: 2022.3.43f1
 
+Tech lead/Project Manager & Level Designer: Carter P
 Level 1 and Level 5 Carter P.
 
-Level 2 Henry T.
+Level 2: Henry T.
 
 Level 3 Spencer D.
 
